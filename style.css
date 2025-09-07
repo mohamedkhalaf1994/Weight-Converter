@@ -1,0 +1,66 @@
+body{
+
+ background-image: linear-gradient(to left top  , yellow, lightblue, yellow);
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+ font-family: 'Courier New', Courier, monospace;
+}
+
+.container{
+
+    background-color: rgba(255, 255, 255, .4);
+    padding: 25px;
+    box-shadow: 0 5px 10px rgba(0,0,0,.3);
+    border-radius: 10px;
+    width: 100%;
+    max-width: 450px;
+
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.input-container{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70%;
+    margin: 30px 0;
+    font-size: 18px;
+}
+
+.input{
+
+    padding: 10px;
+    background: rgba(255, 255, 255, .4);
+    border-color: rgba(255, 255, 255, .4);
+    border-radius: 10px;
+    color: darkgreen;
+    width: 100%;
+    margin-left: 20px;
+    font-size: 18px;
+    outline: none;
+}
+
+p{
+
+    color: green;
+}
+
+#error{
+
+    color: red;
+}
+
+@media (max-width : 300px) {
+    
+    .input-container{
+
+        width: 100%;
+    }
+}
